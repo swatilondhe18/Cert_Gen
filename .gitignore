@@ -1,0 +1,43 @@
+# Dependencies (if any package manager is ever added)
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output (if a build step is added)
+dist/
+build/
+out/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor config
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Generated files
+*.zip
+*.pdf
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploaded assets (local user uploads — not part of source)
+uploads/
+
+# Claude Code internal files (session memory, plans, etc.)
+.claude/
